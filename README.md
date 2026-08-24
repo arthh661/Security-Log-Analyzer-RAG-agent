@@ -1,4 +1,4 @@
-# Security-Log-Analyzer-RAG-agent
+# Security-Log-Analyzer-RAG-Agent
 # Intelligent SIEM — AI-Augmented Security Log Analyzer
 
 A security log analyzer that pairs classical statistical/ML anomaly detection with a retrieval-augmented AI agent — so it can both automatically flag suspicious activity and answer plain-English questions about the logs, grounded in real data rather than guesses.
