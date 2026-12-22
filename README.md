@@ -1,4 +1,3 @@
-# Security-Log-Analyzer-RAG-Agent
 # Intelligent SIEM — AI-Augmented Security Log Analyzer
 
 A security log analyzer that pairs classical statistical/ML anomaly detection with a retrieval-augmented AI agent — so it can both automatically flag suspicious activity and answer plain-English questions about the logs, grounded in real data rather than guesses.
@@ -142,4 +141,3 @@ MIT
 
 Aarth — CS Engineering, University of Allahabad
 Part of a broader SDE + AI/ML portfolio.
-    

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+
+# Generated data (reproducible via: python scripts/generate_logs.py)
+data/*.log
+data/*.csv
+
+# OS
+.DS_Store
+requirement.txt
+
